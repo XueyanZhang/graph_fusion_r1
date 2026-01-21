@@ -1,0 +1,14 @@
+huggingface
+\
+pytorch
+\
+torch dynamo -> fx graph
+\
+inductor -> graph fusion
+\
+triton -> optimization
+(mlir)
+(llvmir)
+(ptx)
+\
+gpu kernel
